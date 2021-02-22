@@ -36,6 +36,9 @@ Within your app create a new directory named: `grpc`, it must contain a `__init_
 ├── ...
 └── urls.py
 ```
+
+We must run the protocol buffer compiler pointing to `<app_name>/grpc/`
+
 ### Adjusting the App
 In order for Django to be able to identify your application and run all your implementations smoothly, we need to make some basic changes.  
 Modify the `apps.py` file, in `name = '<app_name>'` we must add the weni prefix before the app name.
