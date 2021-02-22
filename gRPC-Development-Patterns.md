@@ -18,10 +18,6 @@ The final structure we want should look like this:
 ```
 <app_name>
 ├── apps.py
-├── grpc
-│   ├── __init__.py
-│   ├── <proto_name>_pb2_grpc.py
-│   └── <proto_name>_pb2.py
 ├── __init__.py
 ├── serializers.py
 ├── services.py
