@@ -1,1 +1,1 @@
-# gRPC Development Patterns
+Using some development standards can help us to implement a dockable, safe and easy to maintain solution
